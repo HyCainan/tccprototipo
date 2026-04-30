@@ -1,0 +1,5 @@
+requests
+streamlit
+plotly
+python-dotenv
+twilio
